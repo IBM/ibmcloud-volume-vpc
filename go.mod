@@ -1,12 +1,12 @@
 module github.com/IBM/ibmcloud-volume-vpc
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/IBM-Cloud/ibm-cloud-cli-sdk v1.10.5
-	github.com/IBM/ibmcloud-volume-interface v1.2.26-0.20261210143743-3bb3e521d937
-	github.com/IBM/secret-common-lib v1.1.19-0.20261210141546-fb7e3ab978e1
-	github.com/IBM/secret-utils-lib v1.1.19-0.20261210103021-5cfa1806b912
+	github.com/IBM/ibmcloud-volume-interface v1.2.26
+	github.com/IBM/secret-common-lib v1.1.19
+	github.com/IBM/secret-utils-lib v1.1.19
 	github.com/fatih/structs v1.1.0
 	github.com/gofrs/uuid v4.4.0+incompatible
 	github.com/golang-jwt/jwt/v4 v4.5.2
@@ -62,8 +62,8 @@ require (
 	go.uber.org/multierr v1.11.0 // indirect
 	go.yaml.in/yaml/v2 v2.4.4 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/oauth2 v0.37.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/term v0.48.0 // indirect
